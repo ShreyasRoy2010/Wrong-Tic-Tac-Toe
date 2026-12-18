@@ -1,0 +1,70 @@
+
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 30px;
+}
+
+.game {
+    width: 330px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+}
+
+.cell {
+    background-color: white;
+    height: 100px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cell input {
+    display: none;
+}
+
+.choices {
+    display: none;
+    gap: 10px;
+}
+
+.empty:checked ~ .choices {
+    display: flex;
+}
+
+.choices label {
+    font-size: 25px;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.choices label:hover {
+    color: blue;
+}
+
+.mark {
+    display: none;
+    font-size: 55px;
+}
+
+.x:checked ~ .mark-x {
+    display: block;
+    color: blue;
+}
+
+.o:checked ~ .mark-o {
+    display: block;
+    color: red;
+}
+
+button {
+    padding: 8px 20px;
+    cursor: pointer;
+}
